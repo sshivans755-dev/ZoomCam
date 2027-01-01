@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded background -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M24,8 H84 C92.8,8 100,15.2 100,24 V84 C100,92.8 92.8,100 84,100 H24 C15.2,100 8,92.8 8,84 V24 C8,15.2 15.2,8 24,8 Z" />
+
+    <!-- Viewfinder bump -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,32 H57 L61,40 H41 Z" />
+
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,40 H70 C74.4,40 78,43.6 78,48 V72 C78,76.4 74.4,80 70,80 H38 C33.6,80 30,76.4 30,72 V48 C30,43.6 33.6,40 38,40 Z" />
+
+    <!-- Lens (dark) -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M54,48 C60.63,48 66,53.37 66,60 C66,66.63 60.63,72 54,72 C47.37,72 42,66.63 42,60 C42,53.37 47.37,48 54,48 Z" />
+
+    <!-- Lens highlight -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M50,53 C51.66,53 53,54.34 53,56 C53,57.66 51.66,59 50,59 C48.34,59 47,57.66 47,56 C47,54.34 48.34,53 50,53 Z" />
+
+    <!-- Flash accent -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M70,42 C72.21,42 74,43.79 74,46 C74,48.21 72.21,50 70,50 C67.79,50 66,48.21 66,46 C66,43.79 67.79,42 70,42 Z" />
+</vector>

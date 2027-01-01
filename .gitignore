@@ -1,0 +1,17 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+local.properties
+
+# Toolchain bootstrapped locally (JDK, Gradle distro) — too large for git
+.tools/
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Misc
+*.log

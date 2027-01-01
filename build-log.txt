@@ -1,0 +1,75 @@
+build check started
+19:00:42 installing JDK via winget
+19:44:34 downloading command line tools
+21:23:44 extracting command line tools
+21:23:53 cmdline-tools installed
+21:23:53 accepting licenses
+Accept? (y/N): All SDK package licenses accepted
+
+21:24:03 installing sdk packages
+
+21:25:54 sdk packages done
+21:25:54 local.properties written
+21:26:11 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
+Downloading https://services.gradle.org/distributions/gradle-8.9-bin.zip
+............10%.............20%.............30%........
+21:31:47 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
+21:48:45 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
+18:01:52 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
+18:14:00 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
+Starting a Gradle Daemon, 3 busy Daemons could not be reused, use --status for details
+WARNING: We recommend using a newer Android Gradle plugin to use compileSdk = 35
+
+This Android Gradle plugin (8.5.2) was tested up to compileSdk = 34.
+
+You are strongly encouraged to update your project to use a newer
+Android Gradle plugin that has been tested with compileSdk = 35.
+
+If you are already using the latest version of the Android Gradle plugin,
+you may need to wait until a newer version with support for compileSdk = 35 is available.
+
+For more information refer to the compatibility table:
+https://d.android.com/r/tools/api-level-support
+
+To suppress this warning, add/update
+    android.suppressUnsupportedCompileSdk=35
+to this project's gradle.properties.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugStartupProfile
+> Task :app:mergeDebugJniLibFolders
+> Task :app:checkDebugDuplicateClasses
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeDebugNativeLibs
+> Task :app:mergeExtDexDebug
+> Task :app:mergeLibDexDebug
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libimage_processing_util_jni.so.
+
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:processDebugResources
+> Task :app:compileDebugKotlin
+18:19:57 starting gradle assembleDebug (JAVA_HOME=C:\Users\Admin\ZoomCam\.tools\jdk17)
